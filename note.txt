@@ -1,0 +1,61 @@
+# from library import Library
+# from book import Book
+
+# def main():
+#   library = Library()
+
+#   library.menu()
+#   while True:
+#     opt = input("Choose an option: ")
+#     if opt == "1":
+#       id = input("Enter book ID: ")
+#       title = input("Enter book title: ")
+#       author = input("Enter book author: ")
+#       year = input("Enter book year: ")
+#       book = Book(id, title, author, year)
+#       if library.add_book(book):
+#         print("Book added successfully.")
+#       else:
+#         print("Book with this ID already exists.")
+
+#     elif opt == "2":
+#       print("Books list:")
+#       library.list_books()
+
+#     elif opt == "3":
+#       id_to_remove = input("Enter book ID: ")
+#       if library.remove_book(id_to_remove):
+#         print("Success: Book has been removed.")
+#       else:
+#         print("Error: Could not find a book with that ID.")
+
+#     elif opt == "4":
+#       id = input("Enter book ID: ")
+#       title = input("Enter new title (leave blank to keep current): ")
+#       author = input("Enter new author (leave blank to keep current): ")
+#       year = input("Enter new year (leave blank to keep current): ")
+#       if library.update_book(id, title, author, year):
+#         print("Book updated successfully.")
+#       else:
+#         print("Book not found.")
+
+#     elif opt in ["5", "6", "7"]:
+#       query = input("Enter search term: ")
+#       if opt == "5":
+#         results = library.find_books_by_author(query)
+#       elif opt == "6":
+#         results = library.find_books_by_year(query)
+#       else:
+#         results = library.find_books_by_title(query)
+            
+#       print(f"\nFound {len(results)} match(es):")
+#       for b in results:
+#         print(b)
+#     elif opt == "8":
+#       print("Exiting...")
+#       break
+#     else:
+#       print("Invalid option. Please try again.")
+
+# # if __name__ == "__main__":
+# #   main()
